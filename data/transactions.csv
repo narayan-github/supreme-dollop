@@ -1,0 +1,12 @@
+transaction_id,account_id,amount,transaction_type,transaction_date
+1,1001,500,credit,2024-01-01
+2,1002,200,debit,2024-01-01
+3,1001,,credit,2024-01-02
+4,1003,1000,debit,2024-01-02
+4,1003,1000,debit,2024-01-02
+5,1004,850,credit,2024-01-03
+6,1001,300,debit,2024-01-03
+7,1002,950,credit,2024-01-04
+8,1003,100,debit,2024-01-04
+9,1004,,debit,2024-01-05
+10,1001,1200,credit,2024-01-05
