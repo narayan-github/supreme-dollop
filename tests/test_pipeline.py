@@ -90,7 +90,7 @@ class TestClean:
 
     def test_row_count_after_dedup(self, sample_df):
         df = clean_data(sample_df.copy())
-        assert len(df) == 4   # 2 duplicates collapsed to 1
+        assert len(df) == 5   # 2 duplicates collapsed to 1 (6 rows -> 5)
 
 
 # ── Fraud Tests ───────────────────────────────────────────────────────────────

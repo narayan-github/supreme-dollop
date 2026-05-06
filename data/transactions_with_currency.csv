@@ -1,0 +1,12 @@
+transaction_id,account_id,amount,transaction_type,transaction_date,currency
+1,1001,500.0,credit,2024-01-01,USD
+2,1002,200.0,debit,2024-01-01,EUR
+3,1001,,credit,2024-01-02,GBP
+4,1003,1000.0,debit,2024-01-02,USD
+4,1003,1000.0,debit,2024-01-02,EUR
+5,1004,850.0,credit,2024-01-03,GBP
+6,1001,300.0,debit,2024-01-03,USD
+7,1002,950.0,credit,2024-01-04,EUR
+8,1003,100.0,debit,2024-01-04,GBP
+9,1004,,debit,2024-01-05,USD
+10,1001,1200.0,credit,2024-01-05,EUR

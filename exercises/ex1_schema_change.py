@@ -15,8 +15,11 @@ from src.logger_setup import get_logger
 
 logger = get_logger("ex1")
 
+import numpy as np
 df = pd.read_csv("data/transactions.csv")
-df["currency"] = ["USD","USD","EUR","GBP","USD","EUR","USD","GBP","USD","EUR"][:len(df)]
+# Create a list of currencies and cycle it to match df length
+currencies = ["USD", "EUR", "GBP"]
+df["currency"] = [currencies[i % len(currencies)] for i in range(len(df))]
 evolved_path = "data/transactions_with_currency.csv"
 df.to_csv(evolved_path, index=False)
 print(f"✅ Created {evolved_path} with 'currency' column\n{df.head()}")
