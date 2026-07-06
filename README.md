@@ -1,5 +1,5 @@
-# Banking ETL Pipeline — Lab 4
-## Natural Language → Full Production Pipeline
+# Banking Transactions ETL Pipeline
+## Natural language spec → production pipeline: cleaning, fraud flagging (high-value transactions, risk scoring), and per-account aggregation, with unit tests and GitHub Actions CI.
 
 ### Architecture
 Natural Language Spec
@@ -25,7 +25,7 @@ output/clean_transactions.csv
 output/account_summary.csv
 
 ### Structure
-Lab04/
+supreme-dollop/
 ├── data/transactions.csv
 ├── src/
 │   ├── load.py          # Extract
