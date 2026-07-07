@@ -25,7 +25,7 @@ output/clean_transactions.csv
 output/account_summary.csv
 
 ### Structure
-supreme-dollop/
+banking-fraud-etl/
 ├── data/transactions.csv
 ├── src/
 │   ├── load.py          # Extract
